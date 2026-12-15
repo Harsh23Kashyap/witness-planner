@@ -1,0 +1,1601 @@
+{
+  "case": {
+    "id": "nested-6",
+    "family": "nested",
+    "candidate_count": 6,
+    "formulas": [
+      "(p)",
+      "(p | X p)",
+      "(p | X p | X X p)",
+      "(p | X p | X X p | X X X p)",
+      "(p | X p | X X p | X X X p | X X X X p)",
+      "F p"
+    ],
+    "primary": true,
+    "authored": true
+  },
+  "atomic_propositions": [
+    "p"
+  ],
+  "patterns": [
+    {
+      "mask": 0,
+      "satisfiable": true,
+      "witness": {
+        "prefix": [],
+        "cycle": [
+          {
+            "p": false
+          }
+        ]
+      },
+      "word": "cycle{!p}"
+    },
+    {
+      "mask": 1,
+      "satisfiable": false
+    },
+    {
+      "mask": 2,
+      "satisfiable": false
+    },
+    {
+      "mask": 3,
+      "satisfiable": false
+    },
+    {
+      "mask": 4,
+      "satisfiable": false
+    },
+    {
+      "mask": 5,
+      "satisfiable": false
+    },
+    {
+      "mask": 6,
+      "satisfiable": false
+    },
+    {
+      "mask": 7,
+      "satisfiable": false
+    },
+    {
+      "mask": 8,
+      "satisfiable": false
+    },
+    {
+      "mask": 9,
+      "satisfiable": false
+    },
+    {
+      "mask": 10,
+      "satisfiable": false
+    },
+    {
+      "mask": 11,
+      "satisfiable": false
+    },
+    {
+      "mask": 12,
+      "satisfiable": false
+    },
+    {
+      "mask": 13,
+      "satisfiable": false
+    },
+    {
+      "mask": 14,
+      "satisfiable": false
+    },
+    {
+      "mask": 15,
+      "satisfiable": false
+    },
+    {
+      "mask": 16,
+      "satisfiable": false
+    },
+    {
+      "mask": 17,
+      "satisfiable": false
+    },
+    {
+      "mask": 18,
+      "satisfiable": false
+    },
+    {
+      "mask": 19,
+      "satisfiable": false
+    },
+    {
+      "mask": 20,
+      "satisfiable": false
+    },
+    {
+      "mask": 21,
+      "satisfiable": false
+    },
+    {
+      "mask": 22,
+      "satisfiable": false
+    },
+    {
+      "mask": 23,
+      "satisfiable": false
+    },
+    {
+      "mask": 24,
+      "satisfiable": false
+    },
+    {
+      "mask": 25,
+      "satisfiable": false
+    },
+    {
+      "mask": 26,
+      "satisfiable": false
+    },
+    {
+      "mask": 27,
+      "satisfiable": false
+    },
+    {
+      "mask": 28,
+      "satisfiable": false
+    },
+    {
+      "mask": 29,
+      "satisfiable": false
+    },
+    {
+      "mask": 30,
+      "satisfiable": false
+    },
+    {
+      "mask": 31,
+      "satisfiable": false
+    },
+    {
+      "mask": 32,
+      "satisfiable": true,
+      "witness": {
+        "prefix": [
+          {
+            "p": false
+          },
+          {
+            "p": false
+          },
+          {
+            "p": false
+          },
+          {
+            "p": false
+          },
+          {
+            "p": false
+          }
+        ],
+        "cycle": [
+          {
+            "p": true
+          }
+        ]
+      },
+      "word": "!p; !p; !p; !p; !p; cycle{p}"
+    },
+    {
+      "mask": 33,
+      "satisfiable": false
+    },
+    {
+      "mask": 34,
+      "satisfiable": false
+    },
+    {
+      "mask": 35,
+      "satisfiable": false
+    },
+    {
+      "mask": 36,
+      "satisfiable": false
+    },
+    {
+      "mask": 37,
+      "satisfiable": false
+    },
+    {
+      "mask": 38,
+      "satisfiable": false
+    },
+    {
+      "mask": 39,
+      "satisfiable": false
+    },
+    {
+      "mask": 40,
+      "satisfiable": false
+    },
+    {
+      "mask": 41,
+      "satisfiable": false
+    },
+    {
+      "mask": 42,
+      "satisfiable": false
+    },
+    {
+      "mask": 43,
+      "satisfiable": false
+    },
+    {
+      "mask": 44,
+      "satisfiable": false
+    },
+    {
+      "mask": 45,
+      "satisfiable": false
+    },
+    {
+      "mask": 46,
+      "satisfiable": false
+    },
+    {
+      "mask": 47,
+      "satisfiable": false
+    },
+    {
+      "mask": 48,
+      "satisfiable": true,
+      "witness": {
+        "prefix": [
+          {
+            "p": false
+          },
+          {
+            "p": false
+          },
+          {
+            "p": false
+          },
+          {
+            "p": false
+          }
+        ],
+        "cycle": [
+          {
+            "p": true
+          }
+        ]
+      },
+      "word": "!p; !p; !p; !p; cycle{p}"
+    },
+    {
+      "mask": 49,
+      "satisfiable": false
+    },
+    {
+      "mask": 50,
+      "satisfiable": false
+    },
+    {
+      "mask": 51,
+      "satisfiable": false
+    },
+    {
+      "mask": 52,
+      "satisfiable": false
+    },
+    {
+      "mask": 53,
+      "satisfiable": false
+    },
+    {
+      "mask": 54,
+      "satisfiable": false
+    },
+    {
+      "mask": 55,
+      "satisfiable": false
+    },
+    {
+      "mask": 56,
+      "satisfiable": true,
+      "witness": {
+        "prefix": [
+          {
+            "p": false
+          },
+          {
+            "p": false
+          },
+          {
+            "p": false
+          }
+        ],
+        "cycle": [
+          {
+            "p": true
+          }
+        ]
+      },
+      "word": "!p; !p; !p; cycle{p}"
+    },
+    {
+      "mask": 57,
+      "satisfiable": false
+    },
+    {
+      "mask": 58,
+      "satisfiable": false
+    },
+    {
+      "mask": 59,
+      "satisfiable": false
+    },
+    {
+      "mask": 60,
+      "satisfiable": true,
+      "witness": {
+        "prefix": [
+          {
+            "p": false
+          },
+          {
+            "p": false
+          }
+        ],
+        "cycle": [
+          {
+            "p": true
+          }
+        ]
+      },
+      "word": "!p; !p; cycle{p}"
+    },
+    {
+      "mask": 61,
+      "satisfiable": false
+    },
+    {
+      "mask": 62,
+      "satisfiable": true,
+      "witness": {
+        "prefix": [
+          {
+            "p": false
+          }
+        ],
+        "cycle": [
+          {
+            "p": true
+          }
+        ]
+      },
+      "word": "!p; cycle{p}"
+    },
+    {
+      "mask": 63,
+      "satisfiable": true,
+      "witness": {
+        "prefix": [],
+        "cycle": [
+          {
+            "p": true
+          }
+        ]
+      },
+      "word": "cycle{p}"
+    }
+  ],
+  "source_guided": {
+    "depth": 3,
+    "root": 63,
+    "states": {
+      "32": {
+        "depth": 0,
+        "query": null
+      },
+      "16": {
+        "depth": 0,
+        "query": null
+      },
+      "8": {
+        "depth": 0,
+        "query": null
+      },
+      "24": {
+        "depth": 1,
+        "query": 48,
+        "witness": {
+          "prefix": [
+            {
+              "p": false
+            },
+            {
+              "p": false
+            },
+            {
+              "p": false
+            },
+            {
+              "p": false
+            }
+          ],
+          "cycle": [
+            {
+              "p": true
+            }
+          ]
+        },
+        "word": "!p; !p; !p; !p; cycle{p}",
+        "immediate_eliminations": 1,
+        "best_feasible_immediate_eliminations": 1,
+        "callback_count_for_node": 9
+      },
+      "56": {
+        "depth": 2,
+        "query": 32,
+        "witness": {
+          "prefix": [
+            {
+              "p": false
+            },
+            {
+              "p": false
+            },
+            {
+              "p": false
+            },
+            {
+              "p": false
+            },
+            {
+              "p": false
+            }
+          ],
+          "cycle": [
+            {
+              "p": true
+            }
+          ]
+        },
+        "word": "!p; !p; !p; !p; !p; cycle{p}",
+        "immediate_eliminations": 1,
+        "best_feasible_immediate_eliminations": 1,
+        "callback_count_for_node": 19
+      },
+      "4": {
+        "depth": 0,
+        "query": null
+      },
+      "2": {
+        "depth": 0,
+        "query": null
+      },
+      "1": {
+        "depth": 0,
+        "query": null
+      },
+      "3": {
+        "depth": 1,
+        "query": 62,
+        "witness": {
+          "prefix": [
+            {
+              "p": false
+            }
+          ],
+          "cycle": [
+            {
+              "p": true
+            }
+          ]
+        },
+        "word": "!p; cycle{p}",
+        "immediate_eliminations": 1,
+        "best_feasible_immediate_eliminations": 1,
+        "callback_count_for_node": 9
+      },
+      "7": {
+        "depth": 2,
+        "query": 60,
+        "witness": {
+          "prefix": [
+            {
+              "p": false
+            },
+            {
+              "p": false
+            }
+          ],
+          "cycle": [
+            {
+              "p": true
+            }
+          ]
+        },
+        "word": "!p; !p; cycle{p}",
+        "immediate_eliminations": 1,
+        "best_feasible_immediate_eliminations": 1,
+        "callback_count_for_node": 19
+      },
+      "63": {
+        "depth": 3,
+        "query": 56,
+        "witness": {
+          "prefix": [
+            {
+              "p": false
+            },
+            {
+              "p": false
+            },
+            {
+              "p": false
+            }
+          ],
+          "cycle": [
+            {
+              "p": true
+            }
+          ]
+        },
+        "word": "!p; !p; !p; cycle{p}",
+        "immediate_eliminations": 3,
+        "best_feasible_immediate_eliminations": 3,
+        "callback_count_for_node": 73
+      }
+    },
+    "oracle_backend": "Spot facade; unmodified guided-search function bodies; d10,bmcNone"
+  },
+  "exact_one_step_greedy": {
+    "depth": 3,
+    "states": {
+      "32": {
+        "depth": 0,
+        "query": null
+      },
+      "16": {
+        "depth": 0,
+        "query": null
+      },
+      "8": {
+        "depth": 0,
+        "query": null
+      },
+      "24": {
+        "depth": 1,
+        "query": 48
+      },
+      "56": {
+        "depth": 2,
+        "query": 32
+      },
+      "4": {
+        "depth": 0,
+        "query": null
+      },
+      "2": {
+        "depth": 0,
+        "query": null
+      },
+      "1": {
+        "depth": 0,
+        "query": null
+      },
+      "3": {
+        "depth": 1,
+        "query": 62
+      },
+      "7": {
+        "depth": 2,
+        "query": 60
+      },
+      "63": {
+        "depth": 3,
+        "query": 56
+      }
+    },
+    "root": 63
+  },
+  "lookahead": {
+    "depth": 3,
+    "states": {
+      "1": {
+        "depth": 0,
+        "query": null
+      },
+      "2": {
+        "depth": 0,
+        "query": null
+      },
+      "3": {
+        "depth": 1,
+        "query": 62
+      },
+      "4": {
+        "depth": 0,
+        "query": null
+      },
+      "5": {
+        "depth": 1,
+        "query": 60
+      },
+      "6": {
+        "depth": 1,
+        "query": 60
+      },
+      "7": {
+        "depth": 2,
+        "query": 60
+      },
+      "8": {
+        "depth": 0,
+        "query": null
+      },
+      "9": {
+        "depth": 1,
+        "query": 56
+      },
+      "10": {
+        "depth": 1,
+        "query": 56
+      },
+      "11": {
+        "depth": 2,
+        "query": 56
+      },
+      "12": {
+        "depth": 1,
+        "query": 56
+      },
+      "13": {
+        "depth": 2,
+        "query": 56
+      },
+      "14": {
+        "depth": 2,
+        "query": 56
+      },
+      "15": {
+        "depth": 2,
+        "query": 60
+      },
+      "16": {
+        "depth": 0,
+        "query": null
+      },
+      "17": {
+        "depth": 1,
+        "query": 48
+      },
+      "18": {
+        "depth": 1,
+        "query": 48
+      },
+      "19": {
+        "depth": 2,
+        "query": 48
+      },
+      "20": {
+        "depth": 1,
+        "query": 48
+      },
+      "21": {
+        "depth": 2,
+        "query": 48
+      },
+      "22": {
+        "depth": 2,
+        "query": 48
+      },
+      "23": {
+        "depth": 2,
+        "query": 60
+      },
+      "24": {
+        "depth": 1,
+        "query": 48
+      },
+      "25": {
+        "depth": 2,
+        "query": 48
+      },
+      "26": {
+        "depth": 2,
+        "query": 48
+      },
+      "27": {
+        "depth": 2,
+        "query": 56
+      },
+      "28": {
+        "depth": 2,
+        "query": 48
+      },
+      "29": {
+        "depth": 2,
+        "query": 56
+      },
+      "30": {
+        "depth": 2,
+        "query": 56
+      },
+      "31": {
+        "depth": 3,
+        "query": 48
+      },
+      "32": {
+        "depth": 0,
+        "query": null
+      },
+      "33": {
+        "depth": 1,
+        "query": 32
+      },
+      "34": {
+        "depth": 1,
+        "query": 32
+      },
+      "35": {
+        "depth": 2,
+        "query": 32
+      },
+      "36": {
+        "depth": 1,
+        "query": 32
+      },
+      "37": {
+        "depth": 2,
+        "query": 32
+      },
+      "38": {
+        "depth": 2,
+        "query": 32
+      },
+      "39": {
+        "depth": 2,
+        "query": 60
+      },
+      "40": {
+        "depth": 1,
+        "query": 32
+      },
+      "41": {
+        "depth": 2,
+        "query": 32
+      },
+      "42": {
+        "depth": 2,
+        "query": 32
+      },
+      "43": {
+        "depth": 2,
+        "query": 56
+      },
+      "44": {
+        "depth": 2,
+        "query": 32
+      },
+      "45": {
+        "depth": 2,
+        "query": 56
+      },
+      "46": {
+        "depth": 2,
+        "query": 56
+      },
+      "47": {
+        "depth": 3,
+        "query": 32
+      },
+      "48": {
+        "depth": 1,
+        "query": 32
+      },
+      "49": {
+        "depth": 2,
+        "query": 32
+      },
+      "50": {
+        "depth": 2,
+        "query": 32
+      },
+      "51": {
+        "depth": 2,
+        "query": 48
+      },
+      "52": {
+        "depth": 2,
+        "query": 32
+      },
+      "53": {
+        "depth": 2,
+        "query": 48
+      },
+      "54": {
+        "depth": 2,
+        "query": 48
+      },
+      "55": {
+        "depth": 3,
+        "query": 32
+      },
+      "56": {
+        "depth": 2,
+        "query": 32
+      },
+      "57": {
+        "depth": 2,
+        "query": 48
+      },
+      "58": {
+        "depth": 2,
+        "query": 48
+      },
+      "59": {
+        "depth": 3,
+        "query": 32
+      },
+      "60": {
+        "depth": 2,
+        "query": 48
+      },
+      "61": {
+        "depth": 3,
+        "query": 32
+      },
+      "62": {
+        "depth": 3,
+        "query": 32
+      },
+      "63": {
+        "depth": 3,
+        "query": 48
+      }
+    },
+    "root": 63
+  },
+  "source_callback_calls": [
+    {
+      "kind": "subset",
+      "left": " ( ((p)) ) ",
+      "right": " ( ((p | X p)) ) ",
+      "answer": true
+    },
+    {
+      "kind": "overlap",
+      "left": " ( ((p)) ) ",
+      "right": " ( ((p | X p)) ) ",
+      "answer": true
+    },
+    {
+      "kind": "subset",
+      "left": " ( ((p)) ) ",
+      "right": " ( ((p | X p | X X p)) ) ",
+      "answer": true
+    },
+    {
+      "kind": "overlap",
+      "left": " ( ((p)) ) ",
+      "right": " ( ((p | X p | X X p)) ) ",
+      "answer": true
+    },
+    {
+      "kind": "subset",
+      "left": " ( ((p)) ) ",
+      "right": " ( ((p | X p | X X p | X X X p)) ) ",
+      "answer": true
+    },
+    {
+      "kind": "overlap",
+      "left": " ( ((p)) ) ",
+      "right": " ( ((p | X p | X X p | X X X p)) ) ",
+      "answer": true
+    },
+    {
+      "kind": "subset",
+      "left": " ( ((p)) ) ",
+      "right": " ( ((p | X p | X X p | X X X p | X X X X p)) ) ",
+      "answer": true
+    },
+    {
+      "kind": "overlap",
+      "left": " ( ((p)) ) ",
+      "right": " ( ((p | X p | X X p | X X X p | X X X X p)) ) ",
+      "answer": true
+    },
+    {
+      "kind": "subset",
+      "left": " ( ((p)) ) ",
+      "right": " ( (F p) ) ",
+      "answer": true
+    },
+    {
+      "kind": "overlap",
+      "left": " ( ((p)) ) ",
+      "right": " ( (F p) ) ",
+      "answer": true
+    },
+    {
+      "kind": "subset",
+      "left": " ( ((p | X p)) ) ",
+      "right": " ( ((p)) ) ",
+      "answer": false
+    },
+    {
+      "kind": "overlap",
+      "left": " ( ((p | X p)) ) ",
+      "right": " ( ((p)) ) ",
+      "answer": true
+    },
+    {
+      "kind": "subset",
+      "left": " ( ((p | X p)) ) ",
+      "right": " ( ((p | X p | X X p)) ) ",
+      "answer": true
+    },
+    {
+      "kind": "overlap",
+      "left": " ( ((p | X p)) ) ",
+      "right": " ( ((p | X p | X X p)) ) ",
+      "answer": true
+    },
+    {
+      "kind": "subset",
+      "left": " ( ((p | X p)) ) ",
+      "right": " ( ((p | X p | X X p | X X X p)) ) ",
+      "answer": true
+    },
+    {
+      "kind": "overlap",
+      "left": " ( ((p | X p)) ) ",
+      "right": " ( ((p | X p | X X p | X X X p)) ) ",
+      "answer": true
+    },
+    {
+      "kind": "subset",
+      "left": " ( ((p | X p)) ) ",
+      "right": " ( ((p | X p | X X p | X X X p | X X X X p)) ) ",
+      "answer": true
+    },
+    {
+      "kind": "overlap",
+      "left": " ( ((p | X p)) ) ",
+      "right": " ( ((p | X p | X X p | X X X p | X X X X p)) ) ",
+      "answer": true
+    },
+    {
+      "kind": "subset",
+      "left": " ( ((p | X p)) ) ",
+      "right": " ( (F p) ) ",
+      "answer": true
+    },
+    {
+      "kind": "overlap",
+      "left": " ( ((p | X p)) ) ",
+      "right": " ( (F p) ) ",
+      "answer": true
+    },
+    {
+      "kind": "subset",
+      "left": " ( ((p | X p | X X p)) ) ",
+      "right": " ( ((p)) ) ",
+      "answer": false
+    },
+    {
+      "kind": "overlap",
+      "left": " ( ((p | X p | X X p)) ) ",
+      "right": " ( ((p)) ) ",
+      "answer": true
+    },
+    {
+      "kind": "subset",
+      "left": " ( ((p | X p | X X p)) ) ",
+      "right": " ( ((p | X p)) ) ",
+      "answer": false
+    },
+    {
+      "kind": "overlap",
+      "left": " ( ((p | X p | X X p)) ) ",
+      "right": " ( ((p | X p)) ) ",
+      "answer": true
+    },
+    {
+      "kind": "subset",
+      "left": " ( ((p | X p | X X p)) ) ",
+      "right": " ( ((p | X p | X X p | X X X p)) ) ",
+      "answer": true
+    },
+    {
+      "kind": "overlap",
+      "left": " ( ((p | X p | X X p)) ) ",
+      "right": " ( ((p | X p | X X p | X X X p)) ) ",
+      "answer": true
+    },
+    {
+      "kind": "subset",
+      "left": " ( ((p | X p | X X p)) ) ",
+      "right": " ( ((p | X p | X X p | X X X p | X X X X p)) ) ",
+      "answer": true
+    },
+    {
+      "kind": "overlap",
+      "left": " ( ((p | X p | X X p)) ) ",
+      "right": " ( ((p | X p | X X p | X X X p | X X X X p)) ) ",
+      "answer": true
+    },
+    {
+      "kind": "subset",
+      "left": " ( ((p | X p | X X p)) ) ",
+      "right": " ( (F p) ) ",
+      "answer": true
+    },
+    {
+      "kind": "overlap",
+      "left": " ( ((p | X p | X X p)) ) ",
+      "right": " ( (F p) ) ",
+      "answer": true
+    },
+    {
+      "kind": "subset",
+      "left": " ( ((p | X p | X X p | X X X p)) ) ",
+      "right": " ( ((p)) ) ",
+      "answer": false
+    },
+    {
+      "kind": "overlap",
+      "left": " ( ((p | X p | X X p | X X X p)) ) ",
+      "right": " ( ((p)) ) ",
+      "answer": true
+    },
+    {
+      "kind": "subset",
+      "left": " ( ((p | X p | X X p | X X X p)) ) ",
+      "right": " ( ((p | X p)) ) ",
+      "answer": false
+    },
+    {
+      "kind": "overlap",
+      "left": " ( ((p | X p | X X p | X X X p)) ) ",
+      "right": " ( ((p | X p)) ) ",
+      "answer": true
+    },
+    {
+      "kind": "subset",
+      "left": " ( ((p | X p | X X p | X X X p)) ) ",
+      "right": " ( ((p | X p | X X p)) ) ",
+      "answer": false
+    },
+    {
+      "kind": "overlap",
+      "left": " ( ((p | X p | X X p | X X X p)) ) ",
+      "right": " ( ((p | X p | X X p)) ) ",
+      "answer": true
+    },
+    {
+      "kind": "subset",
+      "left": " ( ((p | X p | X X p | X X X p)) ) ",
+      "right": " ( ((p | X p | X X p | X X X p | X X X X p)) ) ",
+      "answer": true
+    },
+    {
+      "kind": "overlap",
+      "left": " ( ((p | X p | X X p | X X X p)) ) ",
+      "right": " ( ((p | X p | X X p | X X X p | X X X X p)) ) ",
+      "answer": true
+    },
+    {
+      "kind": "subset",
+      "left": " ( ((p | X p | X X p | X X X p)) ) ",
+      "right": " ( (F p) ) ",
+      "answer": true
+    },
+    {
+      "kind": "overlap",
+      "left": " ( ((p | X p | X X p | X X X p)) ) ",
+      "right": " ( (F p) ) ",
+      "answer": true
+    },
+    {
+      "kind": "subset",
+      "left": " ( ((p | X p | X X p | X X X p | X X X X p)) ) ",
+      "right": " ( ((p)) ) ",
+      "answer": false
+    },
+    {
+      "kind": "overlap",
+      "left": " ( ((p | X p | X X p | X X X p | X X X X p)) ) ",
+      "right": " ( ((p)) ) ",
+      "answer": true
+    },
+    {
+      "kind": "subset",
+      "left": " ( ((p | X p | X X p | X X X p | X X X X p)) ) ",
+      "right": " ( ((p | X p)) ) ",
+      "answer": false
+    },
+    {
+      "kind": "overlap",
+      "left": " ( ((p | X p | X X p | X X X p | X X X X p)) ) ",
+      "right": " ( ((p | X p)) ) ",
+      "answer": true
+    },
+    {
+      "kind": "subset",
+      "left": " ( ((p | X p | X X p | X X X p | X X X X p)) ) ",
+      "right": " ( ((p | X p | X X p)) ) ",
+      "answer": false
+    },
+    {
+      "kind": "overlap",
+      "left": " ( ((p | X p | X X p | X X X p | X X X X p)) ) ",
+      "right": " ( ((p | X p | X X p)) ) ",
+      "answer": true
+    },
+    {
+      "kind": "subset",
+      "left": " ( ((p | X p | X X p | X X X p | X X X X p)) ) ",
+      "right": " ( ((p | X p | X X p | X X X p)) ) ",
+      "answer": false
+    },
+    {
+      "kind": "overlap",
+      "left": " ( ((p | X p | X X p | X X X p | X X X X p)) ) ",
+      "right": " ( ((p | X p | X X p | X X X p)) ) ",
+      "answer": true
+    },
+    {
+      "kind": "subset",
+      "left": " ( ((p | X p | X X p | X X X p | X X X X p)) ) ",
+      "right": " ( (F p) ) ",
+      "answer": true
+    },
+    {
+      "kind": "overlap",
+      "left": " ( ((p | X p | X X p | X X X p | X X X X p)) ) ",
+      "right": " ( (F p) ) ",
+      "answer": true
+    },
+    {
+      "kind": "subset",
+      "left": " ( (F p) ) ",
+      "right": " ( ((p)) ) ",
+      "answer": false
+    },
+    {
+      "kind": "overlap",
+      "left": " ( (F p) ) ",
+      "right": " ( ((p)) ) ",
+      "answer": true
+    },
+    {
+      "kind": "subset",
+      "left": " ( (F p) ) ",
+      "right": " ( ((p | X p)) ) ",
+      "answer": false
+    },
+    {
+      "kind": "overlap",
+      "left": " ( (F p) ) ",
+      "right": " ( ((p | X p)) ) ",
+      "answer": true
+    },
+    {
+      "kind": "subset",
+      "left": " ( (F p) ) ",
+      "right": " ( ((p | X p | X X p)) ) ",
+      "answer": false
+    },
+    {
+      "kind": "overlap",
+      "left": " ( (F p) ) ",
+      "right": " ( ((p | X p | X X p)) ) ",
+      "answer": true
+    },
+    {
+      "kind": "subset",
+      "left": " ( (F p) ) ",
+      "right": " ( ((p | X p | X X p | X X X p)) ) ",
+      "answer": false
+    },
+    {
+      "kind": "overlap",
+      "left": " ( (F p) ) ",
+      "right": " ( ((p | X p | X X p | X X X p)) ) ",
+      "answer": true
+    },
+    {
+      "kind": "subset",
+      "left": " ( (F p) ) ",
+      "right": " ( ((p | X p | X X p | X X X p | X X X X p)) ) ",
+      "answer": false
+    },
+    {
+      "kind": "overlap",
+      "left": " ( (F p) ) ",
+      "right": " ( ((p | X p | X X p | X X X p | X X X X p)) ) ",
+      "answer": true
+    },
+    {
+      "kind": "satisfiable",
+      "formula": "(!((p) | (X(p)) | (X(X(p))))) & ((p) | (X(p)) | (X(X(p))) | (X(X(X(p)))))",
+      "answer": true
+    },
+    {
+      "kind": "satisfiable",
+      "formula": "(p) & (!(p)) & (X(!(p))) & (X(X(!(p)))) & (X(X(X(p)))) & (X(X(X(G((p) <-> (X(p)))))))",
+      "answer": false
+    },
+    {
+      "kind": "satisfiable",
+      "formula": "(!(p)) & (X(!(p))) & (X(X(!(p)))) & (X(X(X(p)))) & (X(X(X(G((p) <-> (X(p)))))))",
+      "answer": true
+    },
+    {
+      "kind": "satisfiable",
+      "formula": "(!(p)) & (X(!(p))) & (X(X(!(p)))) & (X(X(X(p)))) & (X(X(X(G((p) <-> (X(p))))))) & ((p) | (X(p)))",
+      "answer": false
+    },
+    {
+      "kind": "satisfiable",
+      "formula": "(!(p)) & (X(!(p))) & (X(X(!(p)))) & (X(X(X(p)))) & (X(X(X(G((p) <-> (X(p))))))) & (!((p) | (X(p))))",
+      "answer": true
+    },
+    {
+      "kind": "satisfiable",
+      "formula": "(!(p)) & (X(!(p))) & (X(X(!(p)))) & (X(X(X(p)))) & (X(X(X(G((p) <-> (X(p))))))) & ((p) | (X(p)) | (X(X(p))))",
+      "answer": false
+    },
+    {
+      "kind": "satisfiable",
+      "formula": "(!(p)) & (X(!(p))) & (X(X(!(p)))) & (X(X(X(p)))) & (X(X(X(G((p) <-> (X(p))))))) & (!((p) | (X(p)) | (X(X(p)))))",
+      "answer": true
+    },
+    {
+      "kind": "satisfiable",
+      "formula": "(!(p)) & (X(!(p))) & (X(X(!(p)))) & (X(X(X(p)))) & (X(X(X(G((p) <-> (X(p))))))) & ((p) | (X(p)) | (X(X(p))) | (X(X(X(p)))))",
+      "answer": true
+    },
+    {
+      "kind": "satisfiable",
+      "formula": "(!(p)) & (X(!(p))) & (X(X(!(p)))) & (X(X(X(p)))) & (X(X(X(G((p) <-> (X(p))))))) & (!((p) | (X(p)) | (X(X(p))) | (X(X(X(p))))))",
+      "answer": false
+    },
+    {
+      "kind": "satisfiable",
+      "formula": "(!(p)) & (X(!(p))) & (X(X(!(p)))) & (X(X(X(p)))) & (X(X(X(G((p) <-> (X(p))))))) & ((p) | (X(p)) | (X(X(p))) | (X(X(X(p)))) | (X(X(X(X(p))))))",
+      "answer": true
+    },
+    {
+      "kind": "satisfiable",
+      "formula": "(!(p)) & (X(!(p))) & (X(X(!(p)))) & (X(X(X(p)))) & (X(X(X(G((p) <-> (X(p))))))) & (!((p) | (X(p)) | (X(X(p))) | (X(X(X(p)))) | (X(X(X(X(p)))))))",
+      "answer": false
+    },
+    {
+      "kind": "satisfiable",
+      "formula": "(!(p)) & (X(!(p))) & (X(X(!(p)))) & (X(X(X(p)))) & (X(X(X(G((p) <-> (X(p))))))) & (F(p))",
+      "answer": true
+    },
+    {
+      "kind": "satisfiable",
+      "formula": "(!(p)) & (X(!(p))) & (X(X(!(p)))) & (X(X(X(p)))) & (X(X(X(G((p) <-> (X(p))))))) & (!(F(p)))",
+      "answer": false
+    },
+    {
+      "kind": "subset",
+      "left": " ( ((p | X p | X X p | X X X p)) ) ",
+      "right": " ( ((p | X p | X X p | X X X p | X X X X p)) ) ",
+      "answer": true
+    },
+    {
+      "kind": "overlap",
+      "left": " ( ((p | X p | X X p | X X X p)) ) ",
+      "right": " ( ((p | X p | X X p | X X X p | X X X X p)) ) ",
+      "answer": true
+    },
+    {
+      "kind": "subset",
+      "left": " ( ((p | X p | X X p | X X X p)) ) ",
+      "right": " ( (F p) ) ",
+      "answer": true
+    },
+    {
+      "kind": "overlap",
+      "left": " ( ((p | X p | X X p | X X X p)) ) ",
+      "right": " ( (F p) ) ",
+      "answer": true
+    },
+    {
+      "kind": "subset",
+      "left": " ( ((p | X p | X X p | X X X p | X X X X p)) ) ",
+      "right": " ( ((p | X p | X X p | X X X p)) ) ",
+      "answer": false
+    },
+    {
+      "kind": "overlap",
+      "left": " ( ((p | X p | X X p | X X X p | X X X X p)) ) ",
+      "right": " ( ((p | X p | X X p | X X X p)) ) ",
+      "answer": true
+    },
+    {
+      "kind": "subset",
+      "left": " ( ((p | X p | X X p | X X X p | X X X X p)) ) ",
+      "right": " ( (F p) ) ",
+      "answer": true
+    },
+    {
+      "kind": "overlap",
+      "left": " ( ((p | X p | X X p | X X X p | X X X X p)) ) ",
+      "right": " ( (F p) ) ",
+      "answer": true
+    },
+    {
+      "kind": "subset",
+      "left": " ( (F p) ) ",
+      "right": " ( ((p | X p | X X p | X X X p)) ) ",
+      "answer": false
+    },
+    {
+      "kind": "overlap",
+      "left": " ( (F p) ) ",
+      "right": " ( ((p | X p | X X p | X X X p)) ) ",
+      "answer": true
+    },
+    {
+      "kind": "subset",
+      "left": " ( (F p) ) ",
+      "right": " ( ((p | X p | X X p | X X X p | X X X X p)) ) ",
+      "answer": false
+    },
+    {
+      "kind": "overlap",
+      "left": " ( (F p) ) ",
+      "right": " ( ((p | X p | X X p | X X X p | X X X X p)) ) ",
+      "answer": true
+    },
+    {
+      "kind": "satisfiable",
+      "formula": "(!((p) | (X(p)) | (X(X(p))) | (X(X(X(p)))) | (X(X(X(X(p))))))) & (F(p))",
+      "answer": true
+    },
+    {
+      "kind": "satisfiable",
+      "formula": "(!(p)) & (X(!(p))) & (X(X(!(p)))) & (X(X(X(!(p))))) & (X(X(X(X(!(p)))))) & (X(X(X(X(X(p)))))) & (X(X(X(X(X(G((p) <-> (X(p))))))))) & ((p) | (X(p)) | (X(X(p))) | (X(X(X(p)))))",
+      "answer": false
+    },
+    {
+      "kind": "satisfiable",
+      "formula": "(!(p)) & (X(!(p))) & (X(X(!(p)))) & (X(X(X(!(p))))) & (X(X(X(X(!(p)))))) & (X(X(X(X(X(p)))))) & (X(X(X(X(X(G((p) <-> (X(p))))))))) & (!((p) | (X(p)) | (X(X(p))) | (X(X(X(p))))))",
+      "answer": true
+    },
+    {
+      "kind": "satisfiable",
+      "formula": "(!(p)) & (X(!(p))) & (X(X(!(p)))) & (X(X(X(!(p))))) & (X(X(X(X(!(p)))))) & (X(X(X(X(X(p)))))) & (X(X(X(X(X(G((p) <-> (X(p))))))))) & ((p) | (X(p)) | (X(X(p))) | (X(X(X(p)))) | (X(X(X(X(p))))))",
+      "answer": false
+    },
+    {
+      "kind": "satisfiable",
+      "formula": "(!(p)) & (X(!(p))) & (X(X(!(p)))) & (X(X(X(!(p))))) & (X(X(X(X(!(p)))))) & (X(X(X(X(X(p)))))) & (X(X(X(X(X(G((p) <-> (X(p))))))))) & (!((p) | (X(p)) | (X(X(p))) | (X(X(X(p)))) | (X(X(X(X(p)))))))",
+      "answer": true
+    },
+    {
+      "kind": "satisfiable",
+      "formula": "(!(p)) & (X(!(p))) & (X(X(!(p)))) & (X(X(X(!(p))))) & (X(X(X(X(!(p)))))) & (X(X(X(X(X(p)))))) & (X(X(X(X(X(G((p) <-> (X(p))))))))) & (F(p))",
+      "answer": true
+    },
+    {
+      "kind": "satisfiable",
+      "formula": "(!(p)) & (X(!(p))) & (X(X(!(p)))) & (X(X(X(!(p))))) & (X(X(X(X(!(p)))))) & (X(X(X(X(X(p)))))) & (X(X(X(X(X(G((p) <-> (X(p))))))))) & (!(F(p)))",
+      "answer": false
+    },
+    {
+      "kind": "subset",
+      "left": " ( ((p | X p | X X p | X X X p)) ) ",
+      "right": " ( ((p | X p | X X p | X X X p | X X X X p)) ) ",
+      "answer": true
+    },
+    {
+      "kind": "overlap",
+      "left": " ( ((p | X p | X X p | X X X p)) ) ",
+      "right": " ( ((p | X p | X X p | X X X p | X X X X p)) ) ",
+      "answer": true
+    },
+    {
+      "kind": "subset",
+      "left": " ( ((p | X p | X X p | X X X p | X X X X p)) ) ",
+      "right": " ( ((p | X p | X X p | X X X p)) ) ",
+      "answer": false
+    },
+    {
+      "kind": "overlap",
+      "left": " ( ((p | X p | X X p | X X X p | X X X X p)) ) ",
+      "right": " ( ((p | X p | X X p | X X X p)) ) ",
+      "answer": true
+    },
+    {
+      "kind": "satisfiable",
+      "formula": "(!((p) | (X(p)) | (X(X(p))) | (X(X(X(p)))))) & ((p) | (X(p)) | (X(X(p))) | (X(X(X(p)))) | (X(X(X(X(p))))))",
+      "answer": true
+    },
+    {
+      "kind": "satisfiable",
+      "formula": "(!(p)) & (X(!(p))) & (X(X(!(p)))) & (X(X(X(!(p))))) & (X(X(X(X(p))))) & (X(X(X(X(G((p) <-> (X(p)))))))) & ((p) | (X(p)) | (X(X(p))) | (X(X(X(p)))))",
+      "answer": false
+    },
+    {
+      "kind": "satisfiable",
+      "formula": "(!(p)) & (X(!(p))) & (X(X(!(p)))) & (X(X(X(!(p))))) & (X(X(X(X(p))))) & (X(X(X(X(G((p) <-> (X(p)))))))) & (!((p) | (X(p)) | (X(X(p))) | (X(X(X(p))))))",
+      "answer": true
+    },
+    {
+      "kind": "satisfiable",
+      "formula": "(!(p)) & (X(!(p))) & (X(X(!(p)))) & (X(X(X(!(p))))) & (X(X(X(X(p))))) & (X(X(X(X(G((p) <-> (X(p)))))))) & ((p) | (X(p)) | (X(X(p))) | (X(X(X(p)))) | (X(X(X(X(p))))))",
+      "answer": true
+    },
+    {
+      "kind": "satisfiable",
+      "formula": "(!(p)) & (X(!(p))) & (X(X(!(p)))) & (X(X(X(!(p))))) & (X(X(X(X(p))))) & (X(X(X(X(G((p) <-> (X(p)))))))) & (!((p) | (X(p)) | (X(X(p))) | (X(X(X(p)))) | (X(X(X(X(p)))))))",
+      "answer": false
+    },
+    {
+      "kind": "subset",
+      "left": " ( ((p)) ) ",
+      "right": " ( ((p | X p)) ) ",
+      "answer": true
+    },
+    {
+      "kind": "overlap",
+      "left": " ( ((p)) ) ",
+      "right": " ( ((p | X p)) ) ",
+      "answer": true
+    },
+    {
+      "kind": "subset",
+      "left": " ( ((p)) ) ",
+      "right": " ( ((p | X p | X X p)) ) ",
+      "answer": true
+    },
+    {
+      "kind": "overlap",
+      "left": " ( ((p)) ) ",
+      "right": " ( ((p | X p | X X p)) ) ",
+      "answer": true
+    },
+    {
+      "kind": "subset",
+      "left": " ( ((p | X p)) ) ",
+      "right": " ( ((p)) ) ",
+      "answer": false
+    },
+    {
+      "kind": "overlap",
+      "left": " ( ((p | X p)) ) ",
+      "right": " ( ((p)) ) ",
+      "answer": true
+    },
+    {
+      "kind": "subset",
+      "left": " ( ((p | X p)) ) ",
+      "right": " ( ((p | X p | X X p)) ) ",
+      "answer": true
+    },
+    {
+      "kind": "overlap",
+      "left": " ( ((p | X p)) ) ",
+      "right": " ( ((p | X p | X X p)) ) ",
+      "answer": true
+    },
+    {
+      "kind": "subset",
+      "left": " ( ((p | X p | X X p)) ) ",
+      "right": " ( ((p)) ) ",
+      "answer": false
+    },
+    {
+      "kind": "overlap",
+      "left": " ( ((p | X p | X X p)) ) ",
+      "right": " ( ((p)) ) ",
+      "answer": true
+    },
+    {
+      "kind": "subset",
+      "left": " ( ((p | X p | X X p)) ) ",
+      "right": " ( ((p | X p)) ) ",
+      "answer": false
+    },
+    {
+      "kind": "overlap",
+      "left": " ( ((p | X p | X X p)) ) ",
+      "right": " ( ((p | X p)) ) ",
+      "answer": true
+    },
+    {
+      "kind": "satisfiable",
+      "formula": "(!((p) | (X(p)))) & ((p) | (X(p)) | (X(X(p))))",
+      "answer": true
+    },
+    {
+      "kind": "satisfiable",
+      "formula": "(p) & (!(p)) & (X(!(p))) & (X(X(p))) & (X(X(G((p) <-> (X(p))))))",
+      "answer": false
+    },
+    {
+      "kind": "satisfiable",
+      "formula": "(!(p)) & (X(!(p))) & (X(X(p))) & (X(X(G((p) <-> (X(p))))))",
+      "answer": true
+    },
+    {
+      "kind": "satisfiable",
+      "formula": "(!(p)) & (X(!(p))) & (X(X(p))) & (X(X(G((p) <-> (X(p)))))) & ((p) | (X(p)))",
+      "answer": false
+    },
+    {
+      "kind": "satisfiable",
+      "formula": "(!(p)) & (X(!(p))) & (X(X(p))) & (X(X(G((p) <-> (X(p)))))) & (!((p) | (X(p))))",
+      "answer": true
+    },
+    {
+      "kind": "satisfiable",
+      "formula": "(!(p)) & (X(!(p))) & (X(X(p))) & (X(X(G((p) <-> (X(p)))))) & ((p) | (X(p)) | (X(X(p))))",
+      "answer": true
+    },
+    {
+      "kind": "satisfiable",
+      "formula": "(!(p)) & (X(!(p))) & (X(X(p))) & (X(X(G((p) <-> (X(p)))))) & (!((p) | (X(p)) | (X(X(p)))))",
+      "answer": false
+    },
+    {
+      "kind": "subset",
+      "left": " ( ((p)) ) ",
+      "right": " ( ((p | X p)) ) ",
+      "answer": true
+    },
+    {
+      "kind": "overlap",
+      "left": " ( ((p)) ) ",
+      "right": " ( ((p | X p)) ) ",
+      "answer": true
+    },
+    {
+      "kind": "subset",
+      "left": " ( ((p | X p)) ) ",
+      "right": " ( ((p)) ) ",
+      "answer": false
+    },
+    {
+      "kind": "overlap",
+      "left": " ( ((p | X p)) ) ",
+      "right": " ( ((p)) ) ",
+      "answer": true
+    },
+    {
+      "kind": "satisfiable",
+      "formula": "(!(p)) & ((p) | (X(p)))",
+      "answer": true
+    },
+    {
+      "kind": "satisfiable",
+      "formula": "(p) & (!(p)) & (X(p)) & (X(G((p) <-> (X(p)))))",
+      "answer": false
+    },
+    {
+      "kind": "satisfiable",
+      "formula": "(!(p)) & (X(p)) & (X(G((p) <-> (X(p)))))",
+      "answer": true
+    },
+    {
+      "kind": "satisfiable",
+      "formula": "(!(p)) & (X(p)) & (X(G((p) <-> (X(p))))) & ((p) | (X(p)))",
+      "answer": true
+    },
+    {
+      "kind": "satisfiable",
+      "formula": "(!(p)) & (X(p)) & (X(G((p) <-> (X(p))))) & (!((p) | (X(p))))",
+      "answer": false
+    }
+  ],
+  "elapsed_seconds": 0.26666108399876975,
+  "scope": "Offline small-set exact query planning, not LLM translation accuracy or a human-user study; satisfiability trusted to Spot2.16."
+}

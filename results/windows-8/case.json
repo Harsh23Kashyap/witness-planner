@@ -1,0 +1,17 @@
+{
+  "id": "windows-8",
+  "family": "windows",
+  "candidate_count": 8,
+  "formulas": [
+    "p",
+    "X p",
+    "X X p",
+    "X X X p",
+    "p & q",
+    "p | q",
+    "(p & !q) | (!p & q)",
+    "X(p & q)"
+  ],
+  "primary": true,
+  "authored": true
+}

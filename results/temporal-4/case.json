@@ -1,0 +1,13 @@
+{
+  "id": "temporal-4",
+  "family": "temporal",
+  "candidate_count": 4,
+  "formulas": [
+    "F p",
+    "G p",
+    "p",
+    "X p"
+  ],
+  "primary": true,
+  "authored": true
+}

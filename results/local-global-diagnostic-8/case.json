@@ -1,0 +1,24 @@
+{
+  "id": "local-global-diagnostic-8",
+  "family": "analytic diagnostic",
+  "candidate_count": 8,
+  "formulas": [
+    "((!p & !q))",
+    "((!p & !q) | (p & !q))",
+    "((!p & !q) | (!p & q))",
+    "((!p & !q) | (p & q))",
+    "((p & !q) | (!p & q))",
+    "((p & !q) | (p & q))",
+    "((!p & q) | (p & q))",
+    "((p & !q) | (!p & q) | (p & q))"
+  ],
+  "primary": false,
+  "authored": true,
+  "declared_query_masks": [
+    15,
+    178,
+    212,
+    232
+  ],
+  "note": "Known constructed local/global decision-tree illustration, not an independently discovered natural-data gain."
+}

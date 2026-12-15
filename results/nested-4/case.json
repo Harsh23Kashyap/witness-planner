@@ -1,0 +1,13 @@
+{
+  "id": "nested-4",
+  "family": "nested",
+  "candidate_count": 4,
+  "formulas": [
+    "(p)",
+    "(p | X p)",
+    "(p | X p | X X p)",
+    "F p"
+  ],
+  "primary": true,
+  "authored": true
+}

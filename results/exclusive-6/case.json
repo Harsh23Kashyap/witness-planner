@@ -1,0 +1,15 @@
+{
+  "id": "exclusive-6",
+  "family": "exclusive",
+  "candidate_count": 6,
+  "formulas": [
+    "(!p & !q & !r)",
+    "(p & !q & !r)",
+    "(!p & q & !r)",
+    "(p & q & !r)",
+    "(!p & !q & r)",
+    "(p & !q & r)"
+  ],
+  "primary": true,
+  "authored": true
+}

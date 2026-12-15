@@ -1,0 +1,254 @@
+{
+  "cases": [
+    {
+      "id": "nested-4",
+      "family": "nested",
+      "candidate_count": 4,
+      "formulas": [
+        "(p)",
+        "(p | X p)",
+        "(p | X p | X X p)",
+        "F p"
+      ],
+      "primary": true,
+      "authored": true
+    },
+    {
+      "id": "exclusive-4",
+      "family": "exclusive",
+      "candidate_count": 4,
+      "formulas": [
+        "(!p & !q & !r)",
+        "(p & !q & !r)",
+        "(!p & q & !r)",
+        "(p & q & !r)"
+      ],
+      "primary": true,
+      "authored": true
+    },
+    {
+      "id": "temporal-4",
+      "family": "temporal",
+      "candidate_count": 4,
+      "formulas": [
+        "F p",
+        "G p",
+        "p",
+        "X p"
+      ],
+      "primary": true,
+      "authored": true
+    },
+    {
+      "id": "response-4",
+      "family": "response",
+      "candidate_count": 4,
+      "formulas": [
+        "G(p -> q)",
+        "G(p -> X q)",
+        "G(p -> F q)",
+        "G(p -> (q | X q))"
+      ],
+      "primary": true,
+      "authored": true
+    },
+    {
+      "id": "windows-4",
+      "family": "windows",
+      "candidate_count": 4,
+      "formulas": [
+        "p",
+        "X p",
+        "X X p",
+        "X X X p"
+      ],
+      "primary": true,
+      "authored": true
+    },
+    {
+      "id": "nested-6",
+      "family": "nested",
+      "candidate_count": 6,
+      "formulas": [
+        "(p)",
+        "(p | X p)",
+        "(p | X p | X X p)",
+        "(p | X p | X X p | X X X p)",
+        "(p | X p | X X p | X X X p | X X X X p)",
+        "F p"
+      ],
+      "primary": true,
+      "authored": true
+    },
+    {
+      "id": "exclusive-6",
+      "family": "exclusive",
+      "candidate_count": 6,
+      "formulas": [
+        "(!p & !q & !r)",
+        "(p & !q & !r)",
+        "(!p & q & !r)",
+        "(p & q & !r)",
+        "(!p & !q & r)",
+        "(p & !q & r)"
+      ],
+      "primary": true,
+      "authored": true
+    },
+    {
+      "id": "temporal-6",
+      "family": "temporal",
+      "candidate_count": 6,
+      "formulas": [
+        "F p",
+        "G p",
+        "p",
+        "X p",
+        "p U q",
+        "q U p"
+      ],
+      "primary": true,
+      "authored": true
+    },
+    {
+      "id": "response-6",
+      "family": "response",
+      "candidate_count": 6,
+      "formulas": [
+        "G(p -> q)",
+        "G(p -> X q)",
+        "G(p -> F q)",
+        "G(p -> (q | X q))",
+        "G((p & !X p) -> F q)",
+        "G((!p & X p) -> X q)"
+      ],
+      "primary": true,
+      "authored": true
+    },
+    {
+      "id": "windows-6",
+      "family": "windows",
+      "candidate_count": 6,
+      "formulas": [
+        "p",
+        "X p",
+        "X X p",
+        "X X X p",
+        "p & q",
+        "p | q"
+      ],
+      "primary": true,
+      "authored": true
+    },
+    {
+      "id": "nested-8",
+      "family": "nested",
+      "candidate_count": 8,
+      "formulas": [
+        "(p)",
+        "(p | X p)",
+        "(p | X p | X X p)",
+        "(p | X p | X X p | X X X p)",
+        "(p | X p | X X p | X X X p | X X X X p)",
+        "(p | X p | X X p | X X X p | X X X X p | X X X X X p)",
+        "(p | X p | X X p | X X X p | X X X X p | X X X X X p | X X X X X X p)",
+        "F p"
+      ],
+      "primary": true,
+      "authored": true
+    },
+    {
+      "id": "exclusive-8",
+      "family": "exclusive",
+      "candidate_count": 8,
+      "formulas": [
+        "(!p & !q & !r)",
+        "(p & !q & !r)",
+        "(!p & q & !r)",
+        "(p & q & !r)",
+        "(!p & !q & r)",
+        "(p & !q & r)",
+        "(!p & q & r)",
+        "(p & q & r)"
+      ],
+      "primary": true,
+      "authored": true
+    },
+    {
+      "id": "temporal-8",
+      "family": "temporal",
+      "candidate_count": 8,
+      "formulas": [
+        "F p",
+        "G p",
+        "p",
+        "X p",
+        "p U q",
+        "q U p",
+        "G(p -> F q)",
+        "F(p & q)"
+      ],
+      "primary": true,
+      "authored": true
+    },
+    {
+      "id": "response-8",
+      "family": "response",
+      "candidate_count": 8,
+      "formulas": [
+        "G(p -> q)",
+        "G(p -> X q)",
+        "G(p -> F q)",
+        "G(p -> (q | X q))",
+        "G((p & !X p) -> F q)",
+        "G((!p & X p) -> X q)",
+        "F(p & q)",
+        "G(p -> (X q & X X q))"
+      ],
+      "primary": true,
+      "authored": true
+    },
+    {
+      "id": "windows-8",
+      "family": "windows",
+      "candidate_count": 8,
+      "formulas": [
+        "p",
+        "X p",
+        "X X p",
+        "X X X p",
+        "p & q",
+        "p | q",
+        "(p & !q) | (!p & q)",
+        "X(p & q)"
+      ],
+      "primary": true,
+      "authored": true
+    },
+    {
+      "id": "local-global-diagnostic-8",
+      "family": "analytic diagnostic",
+      "candidate_count": 8,
+      "formulas": [
+        "((!p & !q))",
+        "((!p & !q) | (p & !q))",
+        "((!p & !q) | (!p & q))",
+        "((!p & !q) | (p & q))",
+        "((p & !q) | (!p & q))",
+        "((p & !q) | (p & q))",
+        "((!p & q) | (p & q))",
+        "((p & !q) | (!p & q) | (p & q))"
+      ],
+      "primary": false,
+      "authored": true,
+      "declared_query_masks": [
+        15,
+        178,
+        212,
+        232
+      ],
+      "note": "Known constructed local/global decision-tree illustration, not an independently discovered natural-data gain."
+    }
+  ],
+  "scope": "15 authored structural primary cases plus one declared analytic diagnostic. Dependent/overlapping formula families, no population inference or original benchmark reproduction."
+}

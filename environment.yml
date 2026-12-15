@@ -1,0 +1,8 @@
+name: witness-check
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - spot=2.16
+  - numpy=2.4.6
+  - tqdm

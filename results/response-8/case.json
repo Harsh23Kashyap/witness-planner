@@ -1,0 +1,17 @@
+{
+  "id": "response-8",
+  "family": "response",
+  "candidate_count": 8,
+  "formulas": [
+    "G(p -> q)",
+    "G(p -> X q)",
+    "G(p -> F q)",
+    "G(p -> (q | X q))",
+    "G((p & !X p) -> F q)",
+    "G((!p & X p) -> X q)",
+    "F(p & q)",
+    "G(p -> (X q & X X q))"
+  ],
+  "primary": true,
+  "authored": true
+}

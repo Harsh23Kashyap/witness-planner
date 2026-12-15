@@ -1,0 +1,15 @@
+{
+  "id": "windows-6",
+  "family": "windows",
+  "candidate_count": 6,
+  "formulas": [
+    "p",
+    "X p",
+    "X X p",
+    "X X X p",
+    "p & q",
+    "p | q"
+  ],
+  "primary": true,
+  "authored": true
+}

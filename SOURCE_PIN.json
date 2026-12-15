@@ -1,0 +1,12 @@
+{
+  "repository": "https://github.com/dmmendo/ARTEMIS",
+  "commit": "9d809bbc95aa55692496c9e7486c65dfc2615d44",
+  "files": {
+    "dist_trace.py": "32199ae00f1a2d452a5aedc80ff5c9fb2e7fc0bbc205f8279f8cc4829667dbb1",
+    "spot_utils.py": "92b27cff0d0b4458ad055032a89ec65afebec1d86557d77055bad5dc3610b468",
+    "nusmv_utils.py": "64bc82c80c926b23f66449cc2dea7a8c100e6b4896209545b8673570498ac6b3",
+    "automaton_utils.py": "558ecc070665321d69f7337ba2829629aed50859cc7270304eff1decde35aa12",
+    "readme.txt": "1aea33ed98f7d7ea48d3e8e8e2b10bff730ac6342fe2a40540d4ebce0a72efb9"
+  },
+  "license": "No license found in the tracked repository inventory; upstream source will not be bundled in a public release."
+}

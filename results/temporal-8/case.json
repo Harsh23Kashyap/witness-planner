@@ -1,0 +1,17 @@
+{
+  "id": "temporal-8",
+  "family": "temporal",
+  "candidate_count": 8,
+  "formulas": [
+    "F p",
+    "G p",
+    "p",
+    "X p",
+    "p U q",
+    "q U p",
+    "G(p -> F q)",
+    "F(p & q)"
+  ],
+  "primary": true,
+  "authored": true
+}

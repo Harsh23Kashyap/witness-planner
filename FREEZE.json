@@ -1,0 +1,16 @@
+{
+  "files": {
+    "SOURCE_PIN.json": "29fe78f87ebd4191bcaad9199c152c4337d44c091d543c02c154af35f2d5a742",
+    "PROTOCOL.md": "835173b44c20524703ad17dea791e921c27227e839fa2eb43a5fe762478b118b",
+    "cohort.json": "33bb111471bd0ba1937c3b8f9d4c3658cff99a81f63add9949699fbba525176c",
+    "prepare.py": "6015f2b6e405c86462db938ee87efee50fb31c19451d6118ffd0257b6f850035",
+    "adapter.py": "815721882b7f274076cacbf7f5b136e88a377765fa8742a5f3307bdc00f9726a",
+    "lookahead.py": "031f1ea47aff54dadec78e9d2ec58524cce891626cbe783e401bbdcc462410c1",
+    "lasso_check.py": "48f088c7c1afc112a5f55ec65ab31e0c88e44c67728e3cf98e17a2541ac6f736",
+    "worker.py": "46cff07f336a5b4324db88f50dfba1711bf31e96b2b92acf04dbe1af1fdb01c3",
+    "validate.py": "69812a9cb63441bb115f29cf99a5d4e8ce4cf7a1f0facf63b29da5280a43d2f0",
+    "analyze.py": "242902d21c6f787498889f947aa03689a8ebac32f72e7c4232a605afe40ed879",
+    "run_first.py": "acc90179155ce98e9a303c6547742c66384e021dd465891227a8ca7cefb14a1c"
+  },
+  "scope": "Prospective16casefreeze,15primary+1declaredanalyticdiagnostic; no cohort outcomes inspected"
+}

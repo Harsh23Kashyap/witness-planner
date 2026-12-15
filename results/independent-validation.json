@@ -1,0 +1,150 @@
+{
+  "passed": true,
+  "cases": [
+    {
+      "case": "nested-4",
+      "sat_witnesses_checked": 5,
+      "bellman_cells_checked": 15,
+      "source_immediate_objective_shortfalls": [],
+      "source_depth": 2,
+      "greedy_depth": 2,
+      "optimal_depth": 2
+    },
+    {
+      "case": "exclusive-4",
+      "sat_witnesses_checked": 5,
+      "bellman_cells_checked": 15,
+      "source_immediate_objective_shortfalls": [],
+      "source_depth": 3,
+      "greedy_depth": 3,
+      "optimal_depth": 3
+    },
+    {
+      "case": "temporal-4",
+      "sat_witnesses_checked": 6,
+      "bellman_cells_checked": 15,
+      "source_immediate_objective_shortfalls": [],
+      "source_depth": 2,
+      "greedy_depth": 2,
+      "optimal_depth": 2
+    },
+    {
+      "case": "response-4",
+      "sat_witnesses_checked": 6,
+      "bellman_cells_checked": 15,
+      "source_immediate_objective_shortfalls": [],
+      "source_depth": 2,
+      "greedy_depth": 2,
+      "optimal_depth": 2
+    },
+    {
+      "case": "windows-4",
+      "sat_witnesses_checked": 16,
+      "bellman_cells_checked": 15,
+      "source_immediate_objective_shortfalls": [],
+      "source_depth": 2,
+      "greedy_depth": 2,
+      "optimal_depth": 2
+    },
+    {
+      "case": "nested-6",
+      "sat_witnesses_checked": 7,
+      "bellman_cells_checked": 63,
+      "source_immediate_objective_shortfalls": [],
+      "source_depth": 3,
+      "greedy_depth": 3,
+      "optimal_depth": 3
+    },
+    {
+      "case": "exclusive-6",
+      "sat_witnesses_checked": 7,
+      "bellman_cells_checked": 63,
+      "source_immediate_objective_shortfalls": [],
+      "source_depth": 5,
+      "greedy_depth": 5,
+      "optimal_depth": 5
+    },
+    {
+      "case": "temporal-6",
+      "sat_witnesses_checked": 13,
+      "bellman_cells_checked": 63,
+      "source_immediate_objective_shortfalls": [],
+      "source_depth": 3,
+      "greedy_depth": 3,
+      "optimal_depth": 3
+    },
+    {
+      "case": "response-6",
+      "sat_witnesses_checked": 12,
+      "bellman_cells_checked": 63,
+      "source_immediate_objective_shortfalls": [],
+      "source_depth": 3,
+      "greedy_depth": 3,
+      "optimal_depth": 3
+    },
+    {
+      "case": "windows-6",
+      "sat_witnesses_checked": 32,
+      "bellman_cells_checked": 63,
+      "source_immediate_objective_shortfalls": [],
+      "source_depth": 3,
+      "greedy_depth": 3,
+      "optimal_depth": 3
+    },
+    {
+      "case": "nested-8",
+      "sat_witnesses_checked": 9,
+      "bellman_cells_checked": 255,
+      "source_immediate_objective_shortfalls": [],
+      "source_depth": 3,
+      "greedy_depth": 3,
+      "optimal_depth": 3
+    },
+    {
+      "case": "exclusive-8",
+      "sat_witnesses_checked": 8,
+      "bellman_cells_checked": 255,
+      "source_immediate_objective_shortfalls": [],
+      "source_depth": 7,
+      "greedy_depth": 7,
+      "optimal_depth": 7
+    },
+    {
+      "case": "temporal-8",
+      "sat_witnesses_checked": 41,
+      "bellman_cells_checked": 255,
+      "source_immediate_objective_shortfalls": [],
+      "source_depth": 3,
+      "greedy_depth": 3,
+      "optimal_depth": 3
+    },
+    {
+      "case": "response-8",
+      "sat_witnesses_checked": 26,
+      "bellman_cells_checked": 255,
+      "source_immediate_objective_shortfalls": [],
+      "source_depth": 3,
+      "greedy_depth": 3,
+      "optimal_depth": 3
+    },
+    {
+      "case": "windows-8",
+      "sat_witnesses_checked": 48,
+      "bellman_cells_checked": 255,
+      "source_immediate_objective_shortfalls": [],
+      "source_depth": 3,
+      "greedy_depth": 3,
+      "optimal_depth": 3
+    },
+    {
+      "case": "local-global-diagnostic-8",
+      "sat_witnesses_checked": 4,
+      "bellman_cells_checked": 255,
+      "source_immediate_objective_shortfalls": [],
+      "source_depth": 4,
+      "greedy_depth": 4,
+      "optimal_depth": 3
+    }
+  ],
+  "scope": "Lasso semantics fixed points and all Bellman/tree accounting independently reconstructed. Spot parser shared; UNSAT statuses trusted to Spot, not independently certified."
+}

@@ -1,0 +1,13 @@
+{
+  "id": "windows-4",
+  "family": "windows",
+  "candidate_count": 4,
+  "formulas": [
+    "p",
+    "X p",
+    "X X p",
+    "X X X p"
+  ],
+  "primary": true,
+  "authored": true
+}

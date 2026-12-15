@@ -1,0 +1,17 @@
+{
+  "id": "nested-8",
+  "family": "nested",
+  "candidate_count": 8,
+  "formulas": [
+    "(p)",
+    "(p | X p)",
+    "(p | X p | X X p)",
+    "(p | X p | X X p | X X X p)",
+    "(p | X p | X X p | X X X p | X X X X p)",
+    "(p | X p | X X p | X X X p | X X X X p | X X X X X p)",
+    "(p | X p | X X p | X X X p | X X X X p | X X X X X p | X X X X X X p)",
+    "F p"
+  ],
+  "primary": true,
+  "authored": true
+}

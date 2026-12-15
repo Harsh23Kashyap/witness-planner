@@ -1,0 +1,13 @@
+{
+  "id": "response-4",
+  "family": "response",
+  "candidate_count": 4,
+  "formulas": [
+    "G(p -> q)",
+    "G(p -> X q)",
+    "G(p -> F q)",
+    "G(p -> (q | X q))"
+  ],
+  "primary": true,
+  "authored": true
+}
